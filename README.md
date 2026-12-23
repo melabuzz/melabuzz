@@ -10,6 +10,8 @@ I started with a brand agency in Tirana in 2018. Since then I've worked with a s
 
 **[Petka Animal Care](https://petka.online/)**: a pet care app for Albania that connects owners with verified sitters. I scoped it in Notion, wireframed it in Figma, prototyped it with Lovable and built it with Claude.
 
+**[Petka Instagram agent](https://github.com/melabuzz/petka-instagram-agent)**: an AI agent I built to answer Petka's Instagram messages in Albanian or English, save each lead and hand tricky chats to a person.
+
 **[Digital Nomads Vlora](https://melabuzz.co/en/#vlora)**: a festival I led creatively with Great Shift. We expected about ten people. More than 50 came on the first night, with no ad budget.
 
 **[Ivinums](https://www.instagram.com/ivinums/)**: a media brand about wine and wine tourism. I founded it and run its community, with 100% organic results and no ads.
