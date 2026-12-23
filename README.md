@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, showing Melabuzz website that I vibecoded 👋
 
 <!--
 **melabuzz/melabuzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
